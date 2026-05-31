@@ -1,0 +1,4 @@
+httpx
+llama-index-core
+llama-index-retrievers-bm25
+pytest

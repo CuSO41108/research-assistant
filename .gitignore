@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+storage/
+data/processed/
+data/raw/backend_knowledge/
+
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
